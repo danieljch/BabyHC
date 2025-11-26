@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		270CA1ED2ED7CAF9006F666D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 270CA1D42ED7CAF6006F666D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 270CA1DB2ED7CAF6006F666D;
+			remoteInfo = BabyHC;
+		};
+		270CA1F72ED7CAF9006F666D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 270CA1D42ED7CAF6006F666D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 270CA1DB2ED7CAF6006F666D;
+			remoteInfo = BabyHC;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		270CA1DC2ED7CAF6006F666D /* BabyHC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BabyHC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		270CA1EC2ED7CAF9006F666D /* BabyHCTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyHCTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		270CA1F62ED7CAF9006F666D /* BabyHCUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BabyHCUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		270CA1DE2ED7CAF6006F666D /* BabyHC */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BabyHC;
+			sourceTree = "<group>";
+		};
+		270CA1EF2ED7CAF9006F666D /* BabyHCTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BabyHCTests;
+			sourceTree = "<group>";
+		};
+		270CA1F92ED7CAF9006F666D /* BabyHCUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BabyHCUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		270CA1D92ED7CAF6006F666D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		270CA1E92ED7CAF9006F666D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		270CA1F32ED7CAF9006F666D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		270CA1D32ED7CAF6006F666D = {
+			isa = PBXGroup;
+			children = (
+				270CA1DE2ED7CAF6006F666D /* BabyHC */,
+				270CA1EF2ED7CAF9006F666D /* BabyHCTests */,
+				270CA1F92ED7CAF9006F666D /* BabyHCUITests */,
+				270CA1DD2ED7CAF6006F666D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		270CA1DD2ED7CAF6006F666D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				270CA1DC2ED7CAF6006F666D /* BabyHC.app */,
+				270CA1EC2ED7CAF9006F666D /* BabyHCTests.xctest */,
+				270CA1F62ED7CAF9006F666D /* BabyHCUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		270CA1DB2ED7CAF6006F666D /* BabyHC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 270CA2002ED7CAF9006F666D /* Build configuration list for PBXNativeTarget "BabyHC" */;
+			buildPhases = (
+				270CA1D82ED7CAF6006F666D /* Sources */,
+				270CA1D92ED7CAF6006F666D /* Frameworks */,
+				270CA1DA2ED7CAF6006F666D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				270CA1DE2ED7CAF6006F666D /* BabyHC */,
+			);
+			name = BabyHC;
+			packageProductDependencies = (
+			);
+			productName = BabyHC;
+			productReference = 270CA1DC2ED7CAF6006F666D /* BabyHC.app */;
+			productType = "com.apple.product-type.application";
+		};
+		270CA1EB2ED7CAF9006F666D /* BabyHCTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 270CA2032ED7CAF9006F666D /* Build configuration list for PBXNativeTarget "BabyHCTests" */;
+			buildPhases = (
+				270CA1E82ED7CAF9006F666D /* Sources */,
+				270CA1E92ED7CAF9006F666D /* Frameworks */,
+				270CA1EA2ED7CAF9006F666D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				270CA1EE2ED7CAF9006F666D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				270CA1EF2ED7CAF9006F666D /* BabyHCTests */,
+			);
+			name = BabyHCTests;
+			packageProductDependencies = (
+			);
+			productName = BabyHCTests;
+			productReference = 270CA1EC2ED7CAF9006F666D /* BabyHCTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		270CA1F52ED7CAF9006F666D /* BabyHCUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 270CA2062ED7CAF9006F666D /* Build configuration list for PBXNativeTarget "BabyHCUITests" */;
+			buildPhases = (
+				270CA1F22ED7CAF9006F666D /* Sources */,
+				270CA1F32ED7CAF9006F666D /* Frameworks */,
+				270CA1F42ED7CAF9006F666D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				270CA1F82ED7CAF9006F666D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				270CA1F92ED7CAF9006F666D /* BabyHCUITests */,
+			);
+			name = BabyHCUITests;
+			packageProductDependencies = (
+			);
+			productName = BabyHCUITests;
+			productReference = 270CA1F62ED7CAF9006F666D /* BabyHCUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		270CA1D42ED7CAF6006F666D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					270CA1DB2ED7CAF6006F666D = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					270CA1EB2ED7CAF9006F666D = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 270CA1DB2ED7CAF6006F666D;
+					};
+					270CA1F52ED7CAF9006F666D = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 270CA1DB2ED7CAF6006F666D;
+					};
+				};
+			};
+			buildConfigurationList = 270CA1D72ED7CAF6006F666D /* Build configuration list for PBXProject "BabyHC" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 270CA1D32ED7CAF6006F666D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 270CA1DD2ED7CAF6006F666D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				270CA1DB2ED7CAF6006F666D /* BabyHC */,
+				270CA1EB2ED7CAF9006F666D /* BabyHCTests */,
+				270CA1F52ED7CAF9006F666D /* BabyHCUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		270CA1DA2ED7CAF6006F666D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		270CA1EA2ED7CAF9006F666D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		270CA1F42ED7CAF9006F666D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		270CA1D82ED7CAF6006F666D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		270CA1E82ED7CAF9006F666D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		270CA1F22ED7CAF9006F666D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		270CA1EE2ED7CAF9006F666D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 270CA1DB2ED7CAF6006F666D /* BabyHC */;
+			targetProxy = 270CA1ED2ED7CAF9006F666D /* PBXContainerItemProxy */;
+		};
+		270CA1F82ED7CAF9006F666D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 270CA1DB2ED7CAF6006F666D /* BabyHC */;
+			targetProxy = 270CA1F72ED7CAF9006F666D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		270CA1FE2ED7CAF9006F666D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		270CA1FF2ED7CAF9006F666D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		270CA2012ED7CAF9006F666D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BabyHC/Preview Content\"";
+				DEVELOPMENT_TEAM = 399AB4SP84;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MySwiftApps.BabyHC;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		270CA2022ED7CAF9006F666D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BabyHC/Preview Content\"";
+				DEVELOPMENT_TEAM = 399AB4SP84;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MySwiftApps.BabyHC;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		270CA2042ED7CAF9006F666D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 399AB4SP84;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MySwiftApps.BabyHCTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BabyHC.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BabyHC";
+			};
+			name = Debug;
+		};
+		270CA2052ED7CAF9006F666D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 399AB4SP84;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MySwiftApps.BabyHCTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BabyHC.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BabyHC";
+			};
+			name = Release;
+		};
+		270CA2072ED7CAF9006F666D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 399AB4SP84;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MySwiftApps.BabyHCUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BabyHC;
+			};
+			name = Debug;
+		};
+		270CA2082ED7CAF9006F666D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 399AB4SP84;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = MySwiftApps.BabyHCUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BabyHC;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		270CA1D72ED7CAF6006F666D /* Build configuration list for PBXProject "BabyHC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				270CA1FE2ED7CAF9006F666D /* Debug */,
+				270CA1FF2ED7CAF9006F666D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		270CA2002ED7CAF9006F666D /* Build configuration list for PBXNativeTarget "BabyHC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				270CA2012ED7CAF9006F666D /* Debug */,
+				270CA2022ED7CAF9006F666D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		270CA2032ED7CAF9006F666D /* Build configuration list for PBXNativeTarget "BabyHCTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				270CA2042ED7CAF9006F666D /* Debug */,
+				270CA2052ED7CAF9006F666D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		270CA2062ED7CAF9006F666D /* Build configuration list for PBXNativeTarget "BabyHCUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				270CA2072ED7CAF9006F666D /* Debug */,
+				270CA2082ED7CAF9006F666D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 270CA1D42ED7CAF6006F666D /* Project object */;
+}
